@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "locall-relay",
+  "main": "worker.mjs",
+  "compatibility_date": "2025-03-10",
+  "workers_dev": true,
+  "preview_urls": false,
+  "durable_objects": {
+    "bindings": [
+      { "name": "RELAY_SHARD", "class_name": "RelayShard" },
+      { "name": "RELAY_DIRECTORY", "class_name": "RelayDirectory" },
+      { "name": "DISCOVERY", "class_name": "Discovery" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["RelayShard", "RelayDirectory", "Discovery"] }
+  ]
+}

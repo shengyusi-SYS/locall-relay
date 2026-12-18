@@ -1,0 +1,2 @@
+# Comma-separated Locall device IDs (64 lowercase hexadecimal characters each).
+RELAY_ALLOWLIST=

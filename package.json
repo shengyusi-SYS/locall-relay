@@ -1,0 +1,19 @@
+{
+  "name": "locall-relay",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "cloudflare": {
+    "bindings": {
+      "RELAY_ALLOWLIST": {
+        "description": "Paste the list from Locall → Settings → Network → Cloudflare. Or enter each device's full 64-character lowercase hex ID, separated by commas. 请粘贴 Locall 生成的白名单，或用英文逗号分隔每台设备的完整 ID。"
+      }
+    }
+  },
+  "dependencies": {
+    "iroh-relay": "https://codeload.github.com/thibmeu/iroh-relay/tar.gz/e4ae5e561b49d5fa461e766e984025968be8f5a5"
+  },
+  "devDependencies": {
+    "wrangler": "4.176.0"
+  }
+}
